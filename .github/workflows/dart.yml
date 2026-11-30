@@ -1,0 +1,17 @@
+name: cota_capcat
+description: COTA CAPCAT - video editor
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  ffmpeg_kit_flutter_new: ^4.1.0
+  file_picker: ^8.3.7
+  video_player: ^2.9.2
+  path_provider: ^2.1.4
+  gal: ^2.3.1
+flutter:
+  uses-material-design: true
+  
